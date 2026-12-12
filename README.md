@@ -16,7 +16,7 @@ The proposed approach combines image preprocessing, feature extraction, feature 
 - Extract image features using HOG and DWT.
 - Combine and select relevant features.
 - Train and evaluate different Machine Learning algorithms.
-- Introduce at least two additional classification algorithms.
+- Introduce two additional classification algorithms.
 - Compare the obtained results with those reported in the original paper.
 
 ## Methodology
@@ -50,7 +50,7 @@ To be selected and implemented as an extension of the original research.
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/SaLmaAbaakil/Brain-Tumor-Classification-ML.git
 cd brain_tumor
 ```
 
